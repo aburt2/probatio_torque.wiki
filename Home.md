@@ -11,3 +11,4 @@ This project is for the development of a Haptic-Feedback Module for Probatio. Th
 4. Create basic Sound Examples for the Block
 
 ## Project Timeline
+![Project Timeline](https://github.com/aburt2/probatio_torque/Images/project_timeline.png)
