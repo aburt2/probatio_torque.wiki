@@ -14,9 +14,9 @@ This project is for the development of a Haptic-Feedback Module for Probatio. Th
 ![Project Timeline](https://github.com/aburt2/probatio_torque/blob/main/Images/project_timeline.png)
 
 ## Project Progress
-- [x] Create System Architecture for Module
-- [x] Port TorqueTuner software
+- [x] ~~Create System Architecture for Module~~
+- [x] ~~Port TorqueTuner software~~
 - [ ] Replicate Mechaduino Functionality
-- [x] Design Probatio Block
-- [x] 3D print Probatio Block
+- [x] ~~Design Probatio Block~~
+- [x] ~~3D print Probatio Block~~
 - [ ] Create Basic Sound Examples
