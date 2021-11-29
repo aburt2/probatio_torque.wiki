@@ -1,0 +1,1 @@
+The Haptic Feedback Module consist of two systems which interact with each other to simulate haptic effects; TorqueTuner system and Closed-loop Stepper Motor control.
