@@ -6,9 +6,11 @@ __Description:__ Control the playback of a module by spinning the motor. The rea
 __Haptic Mode:__ Spin
 
 ![turntablePatch](https://github.com/aburt2/probatio_torque/blob/main/Images/turntable.png)
+
 *Figure 1: Screenshot of Turntable Patch*
 
 ![readDataPatch](https://github.com/aburt2/probatio_torque/blob/main/Images/readData.png)
+
 *Figure 2: Screenshot of readData Patch*
 
 # Pitch Bend
@@ -17,4 +19,5 @@ __Description:__ Control the Pitch Bend of a MIDI channel using the Module. The 
 __Haptic Mode:__ Linear Spring
 
 ![pitchBendPatch](https://github.com/aburt2/probatio_torque/blob/main/Images/pitchBend.png)
+
 *Figure 3: Screenshot of Pitch Bend Patch*
