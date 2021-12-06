@@ -22,4 +22,8 @@ The Haptic Feedback Module consist of two systems which interact with each other
 The Image above shows the system architecture for the Module. An ArduinoNano Board is used to compute all the haptic effects and generate target velocity for the motor. This information is then sent to the L293D motor driver using the Accelstepper Library to control the motor speed. The motors current angle and velocity are sent to a Max patch over serial to act as inputs for sound synthesis.
 
 ## Electronic Diagram
+...
 
+## Haptic Effects
+
+Currently only two effects from Torquetuner work on the system: Linear Spring and Spin. The linear spring effect keeps the motor at an equilibrium position and resists changes to the motor movement increasing the torque linearly the further it is from the equilibrium position. The spin effect maintains the motor speed at a constant velocity.
