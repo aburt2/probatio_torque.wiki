@@ -20,5 +20,10 @@ This project is for the development of a Haptic-Feedback Module for Probatio. Th
 - [x] ~~Design Probatio Block~~
 - [x] ~~3D print Probatio Block~~
 - [x] ~~Create Basic Sound Examples~~
+
+## Future Project Work
 - [ ] Update Firmware to work on Probatio
 - [ ] Update Hardware for NEMA17 Motor
+- [ ] Update 3D printing models for larger NEMA 17 motor
+- [ ] Add rubber washers and foam to minimize rattling
+- [ ] Update knob for firmer attachment to motor shaft
