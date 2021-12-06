@@ -1,3 +1,7 @@
+# Bill of Materials
+..
+
+# System Architecture 
 The Haptic Feedback Module consist of two systems which interact with each other to simulate haptic effects; Sensor system and a Data Processing System.
 
 ![Final Architecture](https://github.com/aburt2/probatio_torque/blob/main/Images/system_architecture-Final%20Architecture.png)
