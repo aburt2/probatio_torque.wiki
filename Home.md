@@ -16,9 +16,9 @@ This project is for the development of a Haptic-Feedback Module for Probatio. Th
 ## Project Progress
 - [x] ~~Create System Architecture for Module~~
 - [x] ~~Port TorqueTuner software~~
-- [ ] ~~Replicate Mechaduino Functionality~~
+- [x] ~~Replicate Mechaduino Functionality~~
 - [x] ~~Design Probatio Block~~
 - [x] ~~3D print Probatio Block~~
-- [ ] ~~Create Basic Sound Examples~~
+- [x] ~~Create Basic Sound Examples~~
 - [ ] Update Firmware to work on Probatio
 - [ ] Update Hardware for NEMA17 Motor
